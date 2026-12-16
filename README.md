@@ -3,6 +3,8 @@
 Data-aware grid component for **Lazarus / LCL** (`TDBGrid` descendant), inspired by
 SMDBGrid. Pure Object Pascal (FPC 3.2.2, `{$mode delphi}`), tested on Windows.
 
+![TFLDBGrid preview](preview.jpg)
+
 [English](#english) | [Italiano](#italiano)
 
 ---
