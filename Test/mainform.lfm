@@ -1,0 +1,22 @@
+object frmMain: TfrmMain
+  Left = 358
+  Height = 536
+  Top = 131
+  Width = 947
+  Caption = 'Test component'
+  LCLVersion = '4.8.0.0'
+  OnCreate = FormCreate
+  object conMain: TZConnection
+    ControlsCodePage = cCP_UTF8
+    Properties.Strings = (
+      'RawStringEncoding=DB_CP'
+    )
+    Connected = True
+    DisableSavepoints = False
+    Port = 0
+    Database = 'World.db3'
+    Protocol = 'sqlite'
+    Left = 265
+    Top = 201
+  end
+end
